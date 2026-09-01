@@ -245,7 +245,7 @@ class AdcActions:
         dict
             A dictionary indicating the success or failure of the activation.
         """
-        max_velocity = 5
+        max_velocity = 10
         default_velocity = 1
 
         # Validate velocity
@@ -317,7 +317,7 @@ class AdcActions:
         Perform a homing operation with the motor controller.
         """
 
-        max_velocity = 5
+        max_velocity = 10
         default_velocity = 1
 
         # Validate velocity
@@ -380,7 +380,7 @@ class AdcActions:
             - "message": A string explaining the failure, only present if "status" is "error".
         """
 
-        max_velocity = 5
+        max_velocity = 10
         default_velocity = 1
 
         # Validate velocity
@@ -430,7 +430,7 @@ class AdcActions:
             - "status": "success" if the zeroing was successful, "error" if it failed.
             - "message": A string explaining the failure, only present if "status" is "error".
         """
-        max_velocity = 5
+        max_velocity = 10
         default_velocity = 1
 
         # Validate velocity input
