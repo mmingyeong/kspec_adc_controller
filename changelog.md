@@ -60,3 +60,10 @@
 - **Error Handling**:
   - **FileNotFoundError Enhancements**: Clear, immediate exceptions if config or lookup CSV files are missing or unreadable, aiding rapid issue identification.
   - **Detailed Stack Traces**: Errors in initialization or config loading now log full exception details, expediting troubleshooting.
+
+### v1.3.0 - Final Release for K-SPEC Publication (2026-09-XX)
+
+- **Publication Freeze**: 
+  - Fixed and frozen as the baseline software version for the K-SPEC ADC instrument paper.
+- **Summary of Capabilities**:
+  - Integrated dual-axis counter-rotating prism control with absolute path management, robust error handling, structured logging, and precise zenith-angle-based lookup transformations.

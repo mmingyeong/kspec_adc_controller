@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Unit test / coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+.pytest_cache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Linting / Type checking
+.ruff_cache/
+.mypy_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Project Specific
+# Logs
+*.log
+src/kspec_adc_controller/log/
+
+# Accidental garbage files
+Dict[str
+dict

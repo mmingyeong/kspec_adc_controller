@@ -1,19 +1,14 @@
 [tool.poetry]
 name = "kspec-adc-controller"
-version = "0.1.0"
-description = ""
-authors = ["Mingyeong Yang"]
-readme = "README.md"
+version = "1.3.0"
 
 [tool.poetry.dependencies]
 python = ">=3.10,<4.0"
+numpy = "*"
+scipy = "*"
 
-[tool.ruff]
-exclude = [
-  "src/legacy",
-]
-required-version = "==0.14.13"
-
-[build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+[tool.poetry.group.dev.dependencies]
+pytest = "*"
+pytest-cov = "*"
+pytest-asyncio = "*"
+ruff = "==0.14.13"
