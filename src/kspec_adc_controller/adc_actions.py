@@ -236,8 +236,8 @@ class AdcActions:
             Input zenith angle (in degrees) that determines the target position for the motors.
         vel_set : int, optional
             The velocity at which to move the motors (in RPM). Defaults to 1.
-            Maximum allowed velocity is 5 RPM. If a value greater than 5 is provided,
-            it will be automatically capped at 5 RPM.
+            Maximum allowed velocity is 10 RPM. If a value greater than 10 is provided,
+            it will be automatically capped at 10 RPM.
             If a negative value is provided, it will be reset to the default value of 1 RPM.
 
         Returns
@@ -368,8 +368,8 @@ class AdcActions:
         ----------
         parking_vel : int, optional
             The velocity at which to move the motors (in RPM). Defaults to 1.
-            Maximum allowed velocity is 5 RPM. If a value greater than 5 is provided,
-            it will be automatically capped at 5 RPM.
+            Maximum allowed velocity is 10 RPM. If a value greater than 10 is provided,
+            it will be automatically capped at 10 RPM.
             If a negative value is provided, it will be reset to the default value of 1 RPM.
 
         Returns
@@ -419,8 +419,8 @@ class AdcActions:
         ----------
         zeroing_vel : int, optional
             The velocity at which to move the motors (in RPM). Defaults to 1.
-            Maximum allowed velocity is 5 RPM. If a value greater than 5 is provided,
-            it will be automatically capped at 5 RPM.
+            Maximum allowed velocity is 10 RPM. If a value greater than 10 is provided,
+            it will be automatically capped at 10 RPM.
             If a negative value is provided, it will be reset to the default value of 1 RPM.
 
         Returns

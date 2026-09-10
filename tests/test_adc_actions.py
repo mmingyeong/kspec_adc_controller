@@ -376,9 +376,9 @@ async def test_activate_caps_velocity_and_uses_calculator(actions):
     assert actions.calculator.calc_from_za_calls == [12.3]
     assert actions.calculator.degree_to_count_calls == [10.0]
 
-    assert (1, -100, 5) in actions.controller.move_motor_calls
-    assert (2, -100, 5) in actions.controller.move_motor_calls
-    assert any("exceeds the limit of 5 RPM" in m for m in actions.logger.warnings)
+    assert (1, -100, 10) in actions.controller.move_motor_calls
+    assert (2, -100, 10) in actions.controller.move_motor_calls
+    assert any("exceeds the limit of 10 RPM" in m for m in actions.logger.warnings)
 
 
 @pytest.mark.asyncio
@@ -439,10 +439,10 @@ async def test_activate_outer_except_branch_is_covered(monkeypatch, actions_modu
 # -------------------------
 @pytest.mark.asyncio
 async def test_homing_velocity_caps_and_calls_controller(actions):
-    res = await actions.homing(homing_vel=10)
+    res = await actions.homing(homing_vel=99)
     assert res["status"] == "success"
-    assert actions.controller.homing_calls == [5]
-    assert any("exceeds the limit of 5 RPM" in m for m in actions.logger.warnings)
+    assert actions.controller.homing_calls == [10]
+    assert any("exceeds the limit of 10 RPM" in m for m in actions.logger.warnings)
 
 
 @pytest.mark.asyncio
