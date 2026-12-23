@@ -4,6 +4,7 @@
 [![tests](https://github.com/mmingyeong/kspec_adc_controller/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/mmingyeong/kspec_adc_controller/actions/workflows/tests.yml)
 [![ruff-lint](https://github.com/mmingyeong/kspec_adc_controller/actions/workflows/ruff-lint.yml/badge.svg)](https://github.com/mmingyeong/kspec_adc_controller/actions/workflows/ruff-lint.yml)
 ![python>=3.10](https://img.shields.io/badge/python-%E2%89%A53.10-blue)
+[![DOI](https://zenodo.org/badge/github/820287681.svg)](https://doi.org/10.5281/zenodo.25555774)
 
 KSPEC-ADC control software for atmospheric dispersion correction during KSPEC observations.  
 It drives two prism rotation motors (counter-rotating wedge prisms), computes prism setpoints from telescope metadata (zenith distance; provided by the K-SPEC ICS), and exposes a unified command-style interface for integration with the K-SPEC ICS.
